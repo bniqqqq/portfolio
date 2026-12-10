@@ -1,0 +1,16 @@
+state_file = "state.txt"
+
+[mail]
+host = "imap.mail.ru"
+port = 993
+user = "почта.ru"
+password = "пароль от почты IMAP"
+folder = "INBOX"          
+interval_secs = 300        
+
+[telegram]
+bot_token = "токен ТГ бота через @BotFather"
+target = "ID чата с юзером через @userinfobot"   
+
+[mtproto]
+link = "локальный MTProto прокси на сервере, например через https://github.com/Flowseal/tg-ws-proxy"
